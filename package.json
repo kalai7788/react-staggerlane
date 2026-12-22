@@ -1,0 +1,28 @@
+{
+  "name": "react-staggerlane",
+  "version": "0.1.0",
+  "description": "Staggered React reveals with viewport triggers, replay and reduced-motion support.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalai7788/react-staggerlane.git"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "types": "./index.d.ts",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "jsdom": "^26.0.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  }
+}
